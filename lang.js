@@ -100,7 +100,7 @@ const LANG_ES = {
   'tcg.btn.webnow': 'Jugar ahora en la web',
   'tcg.apk.title': 'App para Android (APK)',
   'tcg.apk.for': 'Para celulares y tablets Android. La forma más fluida de jugar.',
-  'tcg.apk.s1': 'Toca <strong>Descargar APK</strong>. La descarga empieza sola; si el navegador te avisa sobre el archivo, toca <strong>Descargar de todas formas</strong>.',
+  'tcg.apk.s1': 'Toca <strong>Descargar APK</strong>. Se abre MediaFire: toca su botón azul <strong>DOWNLOAD</strong> (ignora los anuncios o ventanas que aparezcan).',
   'tcg.apk.s2': 'Cuando termine, abre el archivo <strong>FootParadiseTCG-v1.0.14.apk</strong> desde las notificaciones o la carpeta Descargas.',
   'tcg.apk.s3': 'Si Android lo pide, permite <strong>"Instalar apps desconocidas"</strong> para tu navegador o administrador de archivos, vuelve y toca <strong>Instalar</strong>.',
   'tcg.apk.s4': 'Abre <strong>FootParadise TCG</strong>, crea tu cuenta y abre tu sobre de bienvenida.',
